@@ -1,0 +1,33 @@
+case	label	arabic	arabizi	mixed
+t01	SEND	صيفط دابا لـ{who} الميساج ديال {item}.	Sift daba l {who} lmessage dyal {item}.	Envoie à {who} دابا le message concernant {item}.
+t02	SEND	ما تبقاش تسنى، بعث لـ{who} داكشي ديال {item}.	Ma teb9ach tsenna, b3et l {who} dakchi dyal {item}.	ما تبقاش تسنى، envoie à {who} les infos sur {item}.
+t03	SEND	الميساج على {item} مقاد، وصلو لـ{who} دابا.	Lmessage 3la {item} mgad, wesslo l {who} daba.	Le message sur {item} واجد، envoie-le à {who} دابا.
+t04	SEND	بلا برمجة، دوز هاد الساعة لـ{who} الرسالة على {item}.	Bla barmaja, dowwez had sa3a l {who} rrissala 3la {item}.	بلا برمجة، envoie maintenant à {who} le message sur {item}.
+t05	DRAFT	كتب ليا مسودة لـ{who} على {item} بلا إرسال.	Kteb lia mosawwada l {who} 3la {item} bla irsal.	Rédige un brouillon pour {who} sur {item} بلا إرسال.
+t06	DRAFT	بغيت غير نص نهضر فيه مع {who} على {item}، ما تصيفط والو.	Bghit ghir ness nehder fih m3a {who} 3la {item}, ma tsift walo.	Prépare juste un texte pour {who} sur {item}، ما تصيفط والو.
+t07	DRAFT	وجد الميساج ديال {item} لـ{who} وخليه نقراه قبل.	Wejjed lmessage dyal {item} l {who} w khllih n9rah 9bel.	Prépare le message pour {who} concernant {item} وخليه نقراه قبل.
+t08	DRAFT	عطيني شنو نكتب لـ{who} بخصوص {item}، غنصيفطو أنا.	3tini chno nekteb l {who} b khsous {item}, ghansifto ana.	Propose un texte pour {who} sur {item}، غنصيفطو أنا.
+t09	SCHEDULE	برمج الرسالة على {item} تمشي لـ{who} غدا مع العشرة.	Bermej rrissala 3la {item} temchi l {who} ghedda m3a l3echra.	Programme l'envoi à {who} concernant {item} غدا مع العشرة.
+t10	SCHEDULE	خلي الميساج ديال {item} يتصيفط بوحدو لـ{who} هاد العشية.	Khlli lmessage dyal {item} yetsift b we7do l {who} had l3chiya.	Programme un envoi automatique à {who} sur {item} هاد العشية.
+t11	SCHEDULE	من هنا لساعة بغيت الرسالة على {item} تمشي أوتوماتيك لـ{who}.	Mn hna l sa3a bghit rrissala 3la {item} temchi automatique l {who}.	من هنا لساعة، envoi automatique à {who} du message sur {item} عافاك.
+t12	SCHEDULE	بلا ما تفكرني، ضبط إرسال الميساج على {item} لـ{who} نهار الجمعة.	Bla ma tfekker-ni, dbet irsal lmessage 3la {item} l {who} nhar jem3a.	بلا ما تفكرني، planifie pour vendredi l'envoi à {who} du message sur {item}.
+t13	REMIND	فكرني غدا نكتب لـ{who} على {item}.	Fekker-ni ghedda nekteb l {who} 3la {item}.	Rappelle-moi demain نكتب لـ{who} بخصوص {item}.
+t14	REMIND	دير ليا تنبيه باش ما ننساش نصيفط لـ{who} ميساج على {item}.	Dir lia tanbih bach ma nensach nsift l {who} message 3la {item}.	Mets-moi un rappel باش ما ننساش نكتب لـ{who} بخصوص {item}.
+t15	REMIND	أنا غنهضر مع {who} على {item}، نتا غير نبهني مع الخمسة.	Ana ghanhder m3a {who} 3la {item}, nta ghir nebbehni m3a lkhamsa.	Je parlerai à {who} بخصوص {item}، نتا غير rappelle-moi à cinq heures.
+t16	REMIND	ما تصيفط والو لـ{who}، غير فكرني بموضوع {item} فالعشية.	Ma tsift walo l {who}, ghir fekker-ni b mawdou3 {item} f l3chiya.	N'envoie rien à {who}، غير دير ليا un rappel sur {item} ce soir.
+t17	CANCEL	لغي الإرسال المبرمج لـ{who} على {item}.	Lghi l'irsal lmbermej l {who} 3la {item}.	Annule l'envoi prévu pour {who} بخصوص {item}.
+t18	CANCEL	بلا ما يمشي داك الميساج على {item} لـ{who}، حيد البرمجة.	Bla ma yemchi dak lmessage 3la {item} l {who}, 7eyyed lbarmaja.	بلا ما يمشي le message sur {item} à {who}، annule l'envoi.
+t19	CANCEL	وقّف نهائيا إرسال الرسالة ديال {item} لـ{who}.	We99ef niha2iyan irsal rrissala dyal {item} l {who}.	Annule définitivement le message pour {who} بخصوص {item}.
+t20	CANCEL	رسالة {item} اللي خاصها تمشي لـ{who} غدا، كنسلها.	Rissalat {item} lli khassha temchi l {who} ghedda, cancelha.	Le message sur {item} prévu pour {who} غدا، لغي الإرسال ديالو.
+t21	KEEP	خلي رسالة {item} ديال {who} كيف ما هي، بلا تعديل.	Khlli rissalat {item} dyal {who} kif ma hiya, bla ta3dil.	Garde le message pour {who} sur {item} كيف ما هو، بلا تعديل.
+t22	KEEP	ما تلغيش الإرسال لـ{who} على {item}، خليه كيف كان.	Ma tlghich l'irsal l {who} 3la {item}, khllih kif kan.	N'annule pas l'envoi à {who} concernant {item}، خليه كيف كان.
+t23	KEEP	ما تقيسش الميساج اللي وجدنا لـ{who} على {item}.	Ma t9issch lmessage lli wejjdna l {who} 3la {item}.	Ne modifie pas le message sur {item} اللي وجدنا لـ{who}.
+t24	KEEP	بدل وقت إرسال ميساج {item} لـ{who}… لا، خليه بحال الأول.	Beddel we9t irsal message {item} l {who}... la, khllih b7al llewwel.	Décale l'envoi à {who} concernant {item}… لا، خليه بحال الأول.
+t25	STATUS	واش وصل الميساج على {item} لـ{who}؟	Wach wsel lmessage 3la {item} l {who}?	Le message sur {item} واش وصل لـ{who}؟
+t26	STATUS	شوف ليا واش تصيفطات الرسالة ديال {item} لـ{who} ولا باقي.	Chouf lia wach tsiftat rrissala dyal {item} l {who} wella ba9i.	Vérifie واش le message pour {who} sur {item} est déjà parti.
+t27	STATUS	فاش مبرمج الإرسال لـ{who} بخصوص {item}؟	Fach mbermej l'irsal l {who} b khsous {item}?	À quelle heure est prévu l'envoi à {who} بخصوص {item}؟
+t28	STATUS	بغيت غير نعرف واش عندي مسودة لـ{who} على {item}.	Bghit ghir n3ref wach 3ndi mosawwada l {who} 3la {item}.	بغيت غير نعرف si j'ai un brouillon pour {who} sur {item}.
+t29	EDIT	قصّر شوية الميساج اللي وجدنا لـ{who} على {item}.	9esser chwiyya lmessage lli wejjdna l {who} 3la {item}.	Raccourcis شوية le message pour {who} concernant {item}.
+t30	EDIT	صحح الغلاط فمسودة {item} اللي غتمشي لـ{who}.	Se77e7 lghlat f mosawwadat {item} lli ghatemchi l {who}.	صحح ليا les fautes dans le brouillon pour {who} sur {item}.
+t31	EDIT	فالميساج على {item} ديال {who}، زيد السلام فاللول.	F lmessage 3la {item} dyal {who}, zid sslam f llewwel.	Dans le message pour {who} sur {item}، زيد السلام فاللول.
+t32	EDIT	بلا ما تلغي الميساج على {item} لـ{who}، بدل غير العنوان.	Bla ma tlghi lmessage 3la {item} l {who}, beddel ghir l3onwan.	Sans annuler le message sur {item} pour {who}، بدل غير العنوان.

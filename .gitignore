@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+*.jsonl
+!answers.jsonl
+!questions.jsonl
+fresh-data/
+my-core/
+runs/
+.DS_Store

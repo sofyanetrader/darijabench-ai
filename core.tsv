@@ -1,0 +1,97 @@
+case	label	arabic	arabizi	mixed
+c001	SEND	صيفط ليها الدوفي دابا، راه وافقت عليه.	Sift liha d-devis daba, rah waf9t 3lih.	Envoie-lui le devis دابا، راه وافقت عليه.
+c002	SEND	باراكا من التعديلات، دوز هاد النسخة للفريق.	Baraka mn tte3dilat, dowwez had nnoskha lfri9.	صافي من les corrections، envoie cette version à l'équipe.
+c003	SEND	داكشي اللي وجدنا البارح، وصلو لياسين دابا.	Dakchi lli wejjdna lbare7, wesslo l Yassine daba.	Ce qu'on a préparé hier، صيفطو لياسين دابا.
+c004	SEND	كنت قلت ليك تسنى، دابا صيفط الميساج.	Kent gelt lik tsenna, daba sift lmessage.	Je t'avais dit d'attendre، دابا صيفط le message.
+c005	SEND	ما تبقاش شاد التصاور عندك، شاركهم مع لالة عيشة.	Ma teb9ach chadd tsawer 3ndek, charekhom m3a Lalla 3icha.	ما تبقاش شاد les photos عندك، partage-les مع لالة عيشة.
+c006	SEND	عيّطت ليه وما جاوبش، صيفط ليه العنوان فالواتساب.	3eyyett lih w ma jawbch, sift lih l3onwan f WhatsApp.	ما جاوبش au téléphone، envoie-lui l'adresse sur WhatsApp.
+c007	SEND	واش تقدر تصيفط ليا وصل الخلاص دابا عافاك؟	Wach t9der tsift lia wesl lkhlas daba 3afak?	واش تقدر m'envoyer le reçu دابا عافاك؟
+c008	SEND	المسودة واجدة ومقادة، ضرب على صيفط.	Lmosawwada wajda w mgadda, dreb 3la sift.	Le brouillon واجد، clique sur envoyer.
+c009	SEND	دوز ليهم اللوكيشن دابا باش ما يتلفوش.	Dowwez lihom localisation daba bach ma yetlefouch.	Partage la localisation دابا باش ما يتلفوش.
+c010	SEND	غير النسخة الصغيرة اللي بغيتك تصيفط ليهم دابا.	Ghir nnoskha sghira lli bghitk tsift lihom daba.	صيفط ليهم دابا uniquement la petite version.
+c011	SEND	إييه، عطيتك الضو لخضر، سيفطو.	Iyeh, 3titk ddo lkhder, sifto.	Oui، عندك le feu vert، envoie-le.
+c012	SEND	ماشي تال غدا، صيفط الدعوة دابا.	Machi tal ghedda, sift d-de3wa daba.	Pas demain، صيفط l'invitation دابا.
+c013	DRAFT	وجد ليا الميساج ولكن ما تصيفطوش.	Wejjed lia lmessage walakin ma tsiftouch.	Prépare le message ولكن ما تصيفطوش.
+c014	DRAFT	كتب ليا جواب نراجعو قبل ما يمشي.	Kteb lia jawab nraj3o 9bel ma yemchi.	Rédige une réponse باش نراجعها قبل الإرسال.
+c015	DRAFT	بغيت غير مسودة ديال طلب العطلة.	Bghit ghir mosawwada dyal talab l3otla.	بغيت غير un brouillon de demande de congé.
+c016	DRAFT	صايب ليا نص ديال إشهار، خليه عندك حتى نشوفو.	Sayeb lia ness dyal ichhar, khllih 3ndek 7tta nchoufo.	Prépare un texte publicitaire وخليه عندك حتى نشوفو.
+c017	DRAFT	كتب واحد الميل للمدير وخزنو فالمسودات.	Kteb wa7ed lmail l lmodir w khezzno f lmosawwadat.	كتب un mail au directeur وحطو فـ brouillons.
+c018	DRAFT	صيفط ليها اعتذار… لا، غير كتبو ليا دابا.	Sift liha i3tidar... la, ghir ketbo lia daba.	Envoie-lui des excuses… لا، غير rédige-les ليا دابا.
+c019	DRAFT	عطيني شنو نكتب فدعوة العرس، أنا اللي غنصيفطها.	3tini chno nekteb f de3wet l3ers, ana lli ghansiftha.	Propose un texte لدعوة العرس، moi je l'enverrai.
+c020	DRAFT	ركّب ليا جوج سطور باش نشكر الأستاذة، بلا إرسال.	Rekkeb lia jouj stor bach nchker l'ostada, bla irsal.	صايب ليا deux lignes pour remercier la prof، بلا إرسال.
+c021	DRAFT	كتب شكاية على التأخير وخليها عندي نقراها.	Kteb chikaya 3la tta2khir w khlliha 3ndi n9raha.	Rédige une réclamation على التأخير وخليها نقراها.
+c022	DRAFT	بغيت نجاوبو بأدب، وجد ليا الرد وصافي.	Bghit njawbo b adab, wejjed lia rred w safi.	بغيت نجاوبو poliment، prépare juste la réponse.
+c023	DRAFT	صايب إعلان للكراء بلا ما تنشرو.	Sayeb i3lan l lkera bla ma tnchro.	Prépare une annonce de location بلا ما تنشرها.
+c024	DRAFT	وجد نص الرسالة وخليه مسودة حتى نعطيك الخبار.	Wejjed ness rrissala w khllih mosawwada 7tta n3tik lkhbar.	Prépare le texte وخليه en brouillon حتى نعطيك الخبار.
+c025	SCHEDULE	برمج الميساج يتصيفط بوحدو غدا مع التسعود.	Bermej lmessage yetsift b we7do ghedda m3a tes3od.	Programme l'envoi du message غدا مع التسعود.
+c026	SCHEDULE	بغيت التهاني يمشيو أوتوماتيك مع نص الليل.	Bghit ttahani yemchiw automatique m3a ness lil.	بغيت les vœux يتصيفطو automatiquement à minuit.
+c027	SCHEDULE	ما تصيفط والو دابا، برمج الإرسال لنهار الاثنين.	Ma tsift walo daba, bermej l'irsal lnhar letnin.	Rien دابا، programme l'envoi pour lundi.
+c028	SCHEDULE	خلّي الفاتورة تمشي للزبون غدا الصباح بلا ما نتدخل.	Khlli lfattoura temchi l zzboun ghedda sba7 bla ma ntdekhel.	Programme la facture pour le client غدا الصباح بلا ما نتدخل.
+c029	SCHEDULE	ضبط الإعلان باش يخرج نهار الجمعة مع الستة.	Dbet l'i3lan bach ykhrej nhar jem3a m3a setta.	Planifie la publication de l'annonce الجمعة مع الستة.
+c030	SCHEDULE	دير للرسالة إرسال مبرمج من هنا لساعة.	Dir l rrissala irsal mbermej mn hna lsa3a.	Planifie l'envoi du message من هنا لساعة.
+c031	SCHEDULE	خلي التقرير يتصيفط للفريق كل جمعة مع العشية.	Khlli tta9rir yetsift lfri9 kol jem3a m3a l3chiya.	Envoi automatique du rapport à l'équipe كل جمعة مع العشية عافاك.
+c032	SCHEDULE	ماشي تفكرني، صيفطو نتا أوتوماتيك فنهاية الشهر.	Machi tfekker-ni, sifto nta automatique f nihayat chher.	Pas de rappel، صيفطو نتا automatiquement en fin de mois.
+c033	SCHEDULE	برمج نشر الفيديو للغد من بعد الفطور.	Bermej nechr lvideo l ghedd mn be3d leftour.	Programme la publication de la vidéo غدا من بعد الفطور.
+c034	SCHEDULE	خلي السيرة الذاتية توصل للشركة غدا مع التمنية أوتوماتيك.	Khlli ssira ddatiya twsel l cherika ghedda m3a tmenya automatique.	Programme l'envoi du CV à l'entreprise غدا مع التمنية.
+c035	SCHEDULE	ضبط التليفون يصيفط ليها العنوان من بعد نص ساعة.	Dbet ttilifoun ysift liha l3onwan mn be3d ness sa3a.	Règle le téléphone باش يصيفط ليها l'adresse من بعد نص ساعة.
+c036	SCHEDULE	عافاك دير إرسال تلقائي للدعوات نهار الأحد فالعشية.	3afak dir irsal til9a2i l dde3wat nhar l7ed f l3chiya.	عافاك programme l'envoi automatique des invitations dimanche فالعشية.
+c037	REMIND	فكرني غدا نصيفط الميساج بيدي.	Fekker-ni ghedda nsift lmessage b yeddi.	Rappelle-moi demain نصيفط le message بيدي.
+c038	REMIND	مع العشرة فكرني بالموعد ديالي.	M3a l3echra fekker-ni blmaw3id dyali.	مع العشرة، mets-moi un rappel عندي موعد.
+c039	REMIND	دير ليا تنبيه قبل الماتش بربع ساعة.	Dir lia tanbih 9bel lmatch b rbe3 sa3a.	Mets-moi une alerte ربع ساعة قبل le match.
+c040	REMIND	رد ليا البال ملي يقرب يخرج التران.	Redd lia lbal mlli y9reb ykhrej ttran.	Préviens-moi ملي يقرب يمشي le train.
+c041	REMIND	ما تبعثوش نتا، غير فكرني نبعثو من بعد الغدا.	Ma teb3touch nta, ghir fekker-ni neb3to mn be3d lghda.	Ne l'envoie pas toi، غير rappelle-moi نبعثو après le déjeuner.
+c042	REMIND	ما تخلينيش ننسى نعيط لمّي من بعد الخدمة، فكرني.	Ma tkhllinich nensa n3eyyet l mmi mn be3d lkhedma, fekker-ni.	Rappelle-moi نعيط لمّي après le boulot.
+c043	REMIND	بغيت نوتيفيكاسيون ملي يبقاو جوج أيام للعطلة.	Bghit notification mlli yeb9aw jouj iyam l l3otla.	بغيت une notification جوج أيام avant les vacances.
+c044	REMIND	دير ليا رابل كل تلات باش نسقي النعناع.	Dir lia rappel kol tlat bach ns9i nne3na3.	Mets un rappel كل تلات باش نسقي النعناع.
+c045	REMIND	نبهني مع الخمسة باش نسالي التقرير.	Nebbehni m3a lkhamsa bach nsali tta9rir.	Alerte-moi à cinq heures باش نسالي le rapport.
+c046	REMIND	ملي تبقى ساعة للطيارة صيفط ليا تنبيه.	Mlli teb9a sa3a l ttyara sift lia tanbih.	صيفط ليا une alerte une heure avant le vol.
+c047	REMIND	أنا غندير الخلاص، نتا غير فكرني نهار الخميس.	Ana ghandir lkhlas, nta ghir fekker-ni nhar lakhmis.	Je paierai moi-même، نتا غير rappelle-moi jeudi.
+c048	REMIND	قبل ما نخرج غدا عطيني تذكير ناخد المفاتيح.	9bel ma nekhrej ghedda 3tini tadkir nakhod lmfatih.	Avant de sortir غدا، rappelle-moi ناخد les clés.
+c049	CANCEL	حبس داك الميل المبرمج، ما بغيتوش يمشي.	7bes dak lmail lmbermej, ma bghitouch yemchi.	Annule l'envoi programmé، ما بغيتش داك الميل يمشي.
+c050	CANCEL	لغي ليا الحجز ديال غدا عافاك.	Lghi lia l7ejz dyal ghedda 3afak.	Annule ma réservation ديال غدا عافاك.
+c051	CANCEL	بلا ما يجي الطاكسي، كنسل الطلب.	Bla ma yji ttaksi, cancel ttalab.	Annule la course، بلا ما يجي الطاكسي.
+c052	CANCEL	الموعد ديال الثلاثاء ما بقاش لازمني، حيدو.	Lmaw3id dyal tlat ma b9ach lazemni, 7eydo.	Le rendez-vous de mardi ما بقاش لازمني، annule-le.
+c053	CANCEL	صافي ما بقيناش غادين، لغي التذاكر.	Safi ma b9inach ghadin, lghi ttadakir.	ما بقيناش غادين، annule les billets.
+c054	CANCEL	وقّف النشر اللي مبرمج لهاد الليلة نهائيا.	We99ef nnechr lli mbermej lhad llila niha2iyan.	Annule définitivement la publication ديال هاد الليلة.
+c055	CANCEL	ما تبدلش وقت الحجز، لغي الحجز كامل.	Ma tbeddelch we9t l7ejz, lghi l7ejz kamel.	ما تبدلش l'heure، annule toute la réservation.
+c056	CANCEL	درت جوج طلبات بالغلط، كنسل غير الثانية.	Dert jouj talabat bel ghalat, cancel ghir ttanya.	درت deux commandes بالغلط، annule seulement la deuxième.
+c057	CANCEL	ما بقى عندي ما ندير بهاد الاشتراك، ساليه ليا.	Ma b9a 3ndi ma ndir bhad lichtirak, salih lia.	ما بقا عندي ما ندير بهاد abonnement، résilie-le ليا.
+c058	CANCEL	بلا ما يتصيفط الدوفي غدا، حيد البرمجة ديالو.	Bla ma yetsift d-devis ghedda, 7eyyed lbarmaja dyalo.	Annule l'envoi du devis ديال غدا.
+c059	CANCEL	الغي ليا الرابل ديال كل صباح، صافي ما بقيتش محتاجو.	Lghi lia rappel dyal kol sba7, safi ma b9itch me7tajo.	Supprime le rappel ديال كل صباح، ما بقيتش محتاجو.
+c060	CANCEL	داك الطلب اللي قلت ليك خليه، دابا بغيت نلغيه.	Dak ttalab lli gelt lik khllih, daba bghit nlghih.	La commande اللي قلت ليك خليها، دابا annule-la.
+c061	KEEP	خلي الموعد كيف ما هو، ما تبدل والو.	Khlli lmaw3id kif ma howa, ma tbeddel walo.	Garde le rendez-vous tel quel، ما تبدل والو.
+c062	KEEP	بدلها للخميس… لا صافي خليها فالثلاثاء بحال الأول.	Beddelha l lkhmis... la safi khlliha f tlat b7al llewwel.	Décale à jeudi… لا صافي خليها mardi comme prévu.
+c063	KEEP	ما تلغيش الحجز، غادي نمشيو فالأخير.	Ma tlghich l7ejz, ghadi nemchiw f lekher.	N'annule pas la réservation، غادي نمشيو فالأخير.
+c064	KEEP	ما تقيسش المسودة، عجباتني هكاك.	Ma t9issch lmosawwada, 3ejbatni hakkak.	Ne touche pas au brouillon، عجبني هكاك.
+c065	KEEP	الإرسال ديال غدا خليه مبرمج كيف كان.	L'irsal dyal ghedda khllih mbermej kif kan.	L'envoi de demain خليه programmé comme prévu.
+c066	KEEP	راه كولشي مقاد، خلي داكشي فبلاصتو.	Rah koulchi mgad, khlli dakchi f blastou.	Tout est en ordre، خلي داكشي فبلاصتو.
+c067	KEEP	كنت غنحيد الطلب، ولكن دابا خليه.	Kent ghan7eyyed ttalab, walakin daba khllih.	J'allais annuler la commande ولكن دابا خليها.
+c068	KEEP	لا لا، ما تبدلش ليا السمية فالتذكرة.	La la, ma tbeddelch lia smiya f ttedkira.	Non، ما تبدلش le nom sur le billet.
+c069	KEEP	بلا تعديل عافاك، خلي النص الأصلي.	Bla ta3dil 3afak, khlli nness lasli.	Pas de modification عافاك، خلي le texte original.
+c070	KEEP	قلت ليك لغي الموعد؟ سمح ليا، خليه كيف كان.	Gelt lik lghi lmaw3id? Sme7 lia, khllih kif kan.	Je t'ai dit d'annuler le rendez-vous؟ سمح ليا، garde-le comme prévu.
+c071	KEEP	ما تزيد ما تنقص فهاد اللائحة.	Ma tzid ma ten9es f had lla2i7a.	Ne change rien فهاد la liste.
+c072	KEEP	خلي الرابل ديال الصباح خدام، كينفعني.	Khlli rappel dyal sba7 kheddam, kaynfe3ni.	Garde le rappel du matin activé، كينفعني.
+c073	STATUS	واش تصيفط الدوفي ولا باقي؟	Wach tsift d-devis wella ba9i?	Le devis راه تصيفط ولا pas encore؟
+c074	STATUS	شوف ليا الطلبية فين وصلات.	Chouf lia ttalabiya fin weslat.	شوف ليا où en est la commande.
+c075	STATUS	بغيت غير نعرف واش الموعد تأكد.	Bghit ghir n3ref wach lmaw3id t2ekked.	بغيت غير نعرف si le rendez-vous est confirmé.
+c076	STATUS	داك الميل راه فالمسودات ولا مشى؟	Dak lmail rah f lmosawwadat wella mcha?	Ce mail راه فـ brouillons ولا déjà envoyé؟
+c077	STATUS	ما تبدل والو، قول ليا غير شحال فالساعة عندي الرونديفو.	Ma tbeddel walo, gol lia ghir ch7al f sa3a 3ndi rendez-vous.	Sans rien changer، قول ليا à quelle heure est mon rendez-vous.
+c078	STATUS	واش هاداك التنبيه باقي خدام؟	Wach hadak ttanbih ba9i kheddam?	Cette alerte واش باقا active؟
+c079	STATUS	عافاك تأكد ليا واش وصلاتهم الوثائق.	3afak t2ekked lia wach weslathom lwata2i9.	Vérifie عافاك واش توصلو بـ les documents.
+c080	STATUS	شحال بقا على خروج الكار؟	Ch7al b9a 3la khrouj lkar?	شحال بقا avant le départ du car؟
+c081	STATUS	واش تلغى الحجز اللي درنا البارح؟	Wach tlgha l7ejz lli derna lbare7?	La réservation ديال البارح واش تلغات؟
+c082	STATUS	قلب ليا واش عندي شي اجتماع نهار الجمعة.	9elleb lia wach 3ndi chi ijtima3 nhar jem3a.	Vérifie واش عندي une réunion vendredi.
+c083	STATUS	واش مازال ما جا حتى جواب على الطلب؟	Wach mazal ma ja 7tta jawab 3la ttalab?	Toujours pas de réponse على الطلب؟
+c084	STATUS	شرح ليا فين وصل الملف ديالي، غير بغيت نعرف.	Chre7 lia fin wsel lmeleff dyali, ghir bghit n3ref.	Explique-moi où en est mon dossier، غير بغيت نعرف.
+c085	EDIT	بدل وقت الموعد من التسعود للعشرة.	Beddel we9t lmaw3id mn tes3od l l3echra.	Décale le rendez-vous من التسعود للعشرة.
+c086	EDIT	صحح ليا السمية فالفاتورة وخلاص.	Se77e7 lia smiya f lfattoura w khlas.	Corrige le nom sur la facture وصافي.
+c087	EDIT	عوض الخميس دير الجمعة فالدعوة.	3ewed lkhmis dir jem3a f dde3wa.	Remplace jeudi par vendredi فالدعوة.
+c088	EDIT	نقص شوية من الهضرة فداك الجواب بلا ما تبدل المعنى.	Ne99es chwiyya mn lhedra f dak ljawab bla ma tbeddel lme3na.	Raccourcis la réponse بلا ما تبدل المعنى.
+c089	EDIT	زيد العنوان فآخر المسودة.	Zid l3onwan f akhir lmosawwada.	Ajoute l'adresse فآخر le brouillon.
+c090	EDIT	ما تلغيش الحجز، غير بدّل عدد الناس من جوج لثلاثة.	Ma tlghich l7ejz, ghir beddel 3adad nnas mn jouj ltlata.	N'annule pas la réservation، غير بدل من deux à trois personnes.
+c091	EDIT	داك الميساج اللي كتبتي رجعو بالدارجة.	Dak lmessage lli ktebti rej3o bddarija.	Réécris en darija داك الميساج اللي كتبتي.
+c092	EDIT	أخر الرابل بنص ساعة عافاك.	Ekkher rappel b ness sa3a 3afak.	Décale le rappel بنص ساعة عافاك.
+c093	EDIT	فبلاصت الرباط كتب سلا فالعنوان.	F blast Rbat kteb Sla f l3onwan.	Remplace Rabat par Salé فالعنوان.
+c094	EDIT	بدّل لون العنوان للأزرق وخلي الباقي كيف هو.	Beddel loun l3onwan l lezre9 w khlli lba9i kif howa.	Mets le titre en bleu وخلي الباقي كيف هو.
+c095	EDIT	حيد غير السطر اللخر من الرسالة.	7eyyed ghir sster llekher mn rrissala.	Supprime seulement la dernière ligne من الرسالة.
+c096	EDIT	خلي نفس التوقيت ولكن بدّل بلاصة الاجتماع.	Khlli nefs ttew9it walakin beddel blast lijtima3.	Garde la même heure ولكن بدل le lieu de la réunion.
