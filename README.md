@@ -1,5 +1,9 @@
 # DarijaBench AI
 
+[![Downloads of attached release files](https://img.shields.io/github/downloads/sofyanetrader/darijabench-ai/total?label=release%20downloads&color=00765c)](https://github.com/sofyanetrader/darijabench-ai/releases)
+
+[Download the offline quiz](https://github.com/sofyanetrader/darijabench-ai/releases/latest/download/DarijaBench-AI.html) · [Download the full project](https://github.com/sofyanetrader/darijabench-ai/releases/latest/download/DarijaBench-AI.zip)
+
 **Does a model understand the same Moroccan Darija request when the writing changes?**
 
 [بالدارجة المغربية](README.darija.md) · [Try the quiz](play.html) · [Review examples](core.tsv) · [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE)
